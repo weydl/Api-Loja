@@ -1,0 +1,16 @@
+<h1>Detalhes do Produto</h1>
+
+<h2><%= produto.nome %></h2>
+
+<p><strong>Preço:</strong> R$ <%= produto.preco %></p>
+<p><strong>Categoria:</strong> <%= produto.categoria %></p>
+<p><strong>Estoque:</strong> <%= produto.estoque %></p>
+
+<% if (produto.disponivel) { %>
+  <p style="color: green;">Disponível</p>
+<% } else { %>
+  <p style="color: red;">Esgotado</p>
+<% } %>
+
+<a href="/pagina/produtos">⬅ Voltar</a>
+<a href="/pagina/produtos/<%= p.id %>">Ver detalhes</a>

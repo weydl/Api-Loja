@@ -1,0 +1,11 @@
+<h1>Lista de Produtos</h1>
+
+<ul>
+  <% produtos.forEach(p => { %>
+    <li>
+      <%= p.nome %> - R$ <%= p.preco %>
+    </li>
+  <% }) %>
+</ul>
+
+<a href="/pagina/cadastrar">Cadastrar produto</a>

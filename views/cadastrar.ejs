@@ -1,0 +1,15 @@
+<h1>Cadastrar Produto</h1>
+
+<form action="/produtos/cadastrar" method="POST">
+  <input name="nome" placeholder="Nome" required />
+  <input name="preco" type="number" placeholder="Preço" required />
+  <input name="estoque" type="number" placeholder="Estoque" required />
+
+  <select name="categoria">
+    <option>Eletrônico</option>
+    <option>Roupa</option>
+    <option>Alimento</option>
+  </select>
+
+  <button type="submit">Cadastrar</button>
+</form>
